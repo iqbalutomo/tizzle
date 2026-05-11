@@ -1,0 +1,15 @@
+[submodule "tizzle-backend"]
+	path = tizzle-backend
+	url = https://github.com/tizzle-labs/tizzle-backend.git
+
+[submodule "tizzle-landing"]
+	path = tizzle-landing
+	url = https://github.com/tizzle-labs/tizzle-landing.git
+
+[submodule "tizzle-mobile"]
+	path = tizzle-mobile
+	url = https://github.com/tizzle-labs/tizzle-mobile.git
+
+[submodule "tizzle-program"]
+	path = tizzle-program
+	url = https://github.com/tizzle-labs/tizzle-program.git
